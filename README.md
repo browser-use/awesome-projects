@@ -33,6 +33,7 @@ These projects focus on providing server backends or implementing specific proto
 Projects applying `browser-use` principles to solve problems in a specific domain, such as Quality Assessment.
 
 *   [SDET-GENIE](https://github.com/WaiGenie/SDET-GENIE) - An AI-powered QA automation framework leveraging `browser-use` to transform user stories directly into executable test automation code. 
+*   [Leaka](https://github.com/Ary0520/Leaka-AI) - Self-hosted AI QA platform built on `browser-use`: plain-English tests with screenshots, history, and Slack, Jira and Linear reports.
 *   [SpiderCreator](https://github.com/carlosplanchon/spidercreator) - Automated web scraping spider generation using Browser Use and LLMs.
 *   [web-eval-agent](https://github.com/Operative-Sh/web-eval-agent) - An AI-powered MCP agent from [operative.sh](https://operative.sh/) that performs automated UX/UI testing and provides detailed analysis of web apps.
 *   [Rebrowse 🔁](https://github.com/zk1tty/rebrowse-app) - Turn screen-record into 100 multi-executable browser workflows, and share it to your friends in one click. Run it by 2 lines of code with docker-composer.
